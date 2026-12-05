@@ -1614,8 +1614,9 @@ flexibility(document.documentElement);
 #enquiry-form input:not([type=checkbox]),#enquiry-form select,#enquiry-form textarea{width:100%;max-width:100%;box-sizing:border-box;font:inherit;padding:10px 12px;border:1px solid #d6d6d6;border-radius:4px;background:#fafafa}
 #enquiry-form input:focus,#enquiry-form select:focus,#enquiry-form textarea:focus{outline:2px solid #6abf4b;outline-offset:1px;border-color:#6abf4b}
 #enquiry-form .wpforms-required-label{color:#d63637}
-#enquiry-form .enq-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-#enquiry-form .wpforms-submit{background:#6abf4b;color:#fff;border:0;border-radius:4px;padding:12px 26px;font-family:'Poppins',sans-serif;font-weight:500;cursor:pointer}
+#enquiry-form .enq-note{margin:8px 0 0;font-size:.9em;opacity:.8}
+#enquiry-form .wpforms-submit i{margin-right:6px}
+#enquiry-form .wpforms-submit{background:#0f7a3d;color:#fff;border:0;border-radius:4px;padding:12px 26px;font-family:'Poppins',sans-serif;font-weight:500;cursor:pointer}
 #enquiry-form .wpforms-submit[disabled]{opacity:.6;cursor:wait}
 #enquiry-form .enq-status{margin:14px 0 0;font-weight:500}
 #enquiry-form .enq-status.ok{color:#1f6b1f}
@@ -1824,21 +1825,17 @@ Plants. Lawns. Landscaping.
 </div>
 <div class="elementor-element elementor-element-77fff61 elementor-widget elementor-widget-shortcode" data-id="77fff61" data-element_type="widget" data-widget_type="shortcode.default">
 <div class="elementor-widget-container">
-<div class="elementor-shortcode"><div class="wpforms-container" id="enquiry-form-wrap"><form id="enquiry-form" class="wpforms-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
-<input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
-<input type="hidden" name="subject" value="New website enquiry - The Rose Garden">
-<input type="hidden" name="from_name" value="rosegardens.in contact form">
-<input type="hidden" name="redirect" value="https://www.rosegardens.in/contact.html?sent=1">
-<input type="checkbox" name="botcheck" class="enq-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="elementor-shortcode"><div class="wpforms-container" id="enquiry-form-wrap"><form id="enquiry-form" class="wpforms-form" novalidate>
 <div class="wpforms-field-container">
 <div class="wpforms-field"><label class="wpforms-field-label" for="enq-name">Your Name <span class="wpforms-required-label">*</span></label><input type="text" id="enq-name" name="name" class="wpforms-field-large" autocomplete="name" required></div>
-<div class="wpforms-field"><label class="wpforms-field-label" for="enq-email">Your Email <span class="wpforms-required-label">*</span></label><input type="email" id="enq-email" name="email" class="wpforms-field-large" autocomplete="email" required></div>
-<div class="wpforms-field"><label class="wpforms-field-label" for="enq-phone">Phone / WhatsApp</label><input type="tel" id="enq-phone" name="phone" class="wpforms-field-large" autocomplete="tel" inputmode="tel"></div>
+<div class="wpforms-field"><label class="wpforms-field-label" for="enq-email">Your Email</label><input type="email" id="enq-email" name="email" class="wpforms-field-large" autocomplete="email"></div>
+<div class="wpforms-field"><label class="wpforms-field-label" for="enq-phone">Phone (if different from your WhatsApp)</label><input type="tel" id="enq-phone" name="phone" class="wpforms-field-large" autocomplete="tel" inputmode="tel"></div>
+<div class="wpforms-field"><label class="wpforms-field-label" for="enq-place">Your Area / Location</label><input type="text" id="enq-place" name="location" class="wpforms-field-large" placeholder="e.g. Kowdiar, Thiruvananthapuram"></div>
 <div class="wpforms-field"><label class="wpforms-field-label" for="enq-topic">What do you need? <span class="wpforms-required-label">*</span></label><select id="enq-topic" name="enquiry_type" class="wpforms-field-large" required>
 <option value="">Choose one</option><option>Landscaping for my home</option><option>Landscaping for a building project</option><option>Garden maintenance</option><option>Potted / indoor plants</option><option>Plants for my shop (retail supply)</option><option>Something else</option></select></div>
 <div class="wpforms-field"><label class="wpforms-field-label" for="enq-message">Your Message <span class="wpforms-required-label">*</span></label><textarea id="enq-message" name="message" class="wpforms-field-medium" rows="5" required></textarea></div>
 </div>
-<div class="wpforms-submit-container"><button type="submit" class="wpforms-submit">Send Message</button></div>
+<div class="wpforms-submit-container"><button type="submit" class="wpforms-submit"><i class="fab fa-whatsapp" aria-hidden="true"></i> Send on WhatsApp</button><p class="enq-note">This opens WhatsApp with your message filled in. Just tap send.</p></div>
 <p id="enq-status" class="enq-status" role="status" aria-live="polite"></p>
 </form></div>  </div>
 </div>
@@ -1933,30 +1930,23 @@ var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false
   var form = document.getElementById('enquiry-form');
   if (!form) return;
   var status = document.getElementById('enq-status');
-  var button = form.querySelector('button[type=submit]');
-  var whatsapp = 'https://api.whatsapp.com/send?phone=919387775006&text=Hi';
-  function show(msg, ok) { status.className = 'enq-status ' + (ok ? 'ok' : 'err'); status.innerHTML = msg; }
-  if (/[?&]sent=1/.test(location.search)) show('Thank you! Your message has been sent. We will get back to you soon.', true);
+  var NUMBER = '919387775006';
+  function val(name) { var el = form.elements[name]; return el ? el.value.trim() : ''; }
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     if (!form.checkValidity()) { form.reportValidity(); return; }
-    if (form.access_key.value.indexOf('YOUR_') === 0) {
-      show('Sorry, the form is not connected yet. Please <a href="' + whatsapp + '" target="_blank" rel="noopener">message us on WhatsApp</a> or call <a href="tel:+919387775006">+91 938 777 5006</a>.', false);
-      return;
-    }
-    button.disabled = true; button.textContent = 'Sending...'; show('', true);
-    var data = Object.fromEntries(new FormData(form).entries());
-    delete data.redirect;
-    fetch('https://api.web3forms.com/submit', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify(data)
-    }).then(function (r) { return r.json(); }).then(function (res) {
-      if (res.success) { form.reset(); show('Thank you! Your message has been sent. We will get back to you soon.', true); }
-      else { throw new Error(res.message || 'failed'); }
-    }).catch(function () {
-      show('Sorry, your message could not be sent. Please <a href="' + whatsapp + '" target="_blank" rel="noopener">message us on WhatsApp</a> or call <a href="tel:+919387775006">+91 938 777 5006</a>.', false);
-    }).finally(function () { button.disabled = false; button.textContent = 'Send Message'; });
+    var lines = ['Hi, I have an enquiry from rosegardens.in', '',
+      '*Name:* ' + val('name'),
+      '*Enquiry:* ' + val('enquiry_type')];
+    if (val('location')) lines.push('*Location:* ' + val('location'));
+    if (val('phone')) lines.push('*Phone:* ' + val('phone'));
+    if (val('email')) lines.push('*Email:* ' + val('email'));
+    lines.push('', val('message'));
+    var url = 'https://wa.me/' + NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
+    var win = window.open(url, '_blank'); if (win) win.opener = null;
+    if (!win) location.href = url;
+    status.className = 'enq-status ok';
+    status.innerHTML = 'WhatsApp should open with your message. If it didn\'t, <a href="' + url + '" target="_blank" rel="noopener">tap here</a> or call <a href="tel:+919387775006">+91 938 777 5006</a>.';
   });
 })();
 </script>
