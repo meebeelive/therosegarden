@@ -6,36 +6,37 @@ let appFooter = `
 <div class="ast-builder-footer-grid-columns site-primary-footer-inner-wrap ast-builder-grid-row">
 <div class="site-footer-primary-section-1 site-footer-section site-footer-section-1">
 <aside class="footer-widget-area widget-area site-footer-focus-item footer-widget-area-inner" data-section="sidebar-widgets-footer-widget-1" aria-label="Footer Widget 1">
-<section id="text-3" class="widget widget_text"><h2 class="widget-title">Contact Info</h2> <div class="textwidget"><p>25-B, P.R.A, Vazhayila,<br/>Trivandrum,
-Kerala, India.<br/>
-+91 938 777 5006<br/>
+<section id="text-3" class="widget widget_text"><p class="widget-title">Contact Info</p> <div class="textwidget"><p>PRA 25-B, Puravoorkonam, Vazhayila,<br/>Karakulam, Thiruvananthapuram,<br/>Kerala 695564<br/>
+<a href="tel:+919387775006">+91 938 777 5006</a><br/>
+<a href="https://maps.app.goo.gl/ZFRXVUU5RNt4CRcv6" target="_blank" rel="noopener">Open in Google Maps</a><br/>
 <a href="mailto:rajan.rehna@gmail.com" target="_blank">rajan.rehna@gmail.com</a>
 </div>
 </section> </aside>
 </div>
 <div class="site-footer-primary-section-2 site-footer-section site-footer-section-2">
 <aside class="footer-widget-area widget-area site-footer-focus-item footer-widget-area-inner" data-section="sidebar-widgets-footer-widget-2" aria-label="Footer Widget 2">
-<section id="nav_menu-3" class="widget widget_nav_menu"><h2 class="widget-title">Quick Links</h2><nav class="menu-quick-links-container" aria-label="Quick Links">
+<section id="nav_menu-3" class="widget widget_nav_menu"><p class="widget-title">Quick Links</p><nav class="menu-quick-links-container" aria-label="Quick Links">
 <ul id="menu-quick-links" class="menu">
 <li id="menu-item-641" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-641"><a href="https://www.meebee.live/category/all-products" class="menu-link" target="_blank">Shop</a></li>
 <li id="menu-item-642" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-642"><a href="./about.html" class="menu-link">About</a></li>
 <li id="menu-item-643" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-643"><a href="./services.html" class="menu-link">Services</a></li>
 <li id="menu-item-644" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-644"><a href="./projects.html" class="menu-link">Projects</a></li>
+<li id="menu-item-645" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-645"><a href="./faq.html" class="menu-link">FAQ</a></li>
 <li id="menu-item-646" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-646"><a href="./contact.html" class="menu-link">Contact</a></li>
 </ul></nav></section> </aside>
 </div>
 <div class="site-footer-primary-section-3 site-footer-section site-footer-section-3">
 <aside class="footer-widget-area widget-area site-footer-focus-item footer-widget-area-inner" data-section="sidebar-widgets-footer-widget-3" aria-label="Footer Widget 3">
-<section id="nav_menu-5" class="widget widget_nav_menu"><h2 class="widget-title">Our Services</h2><nav class="menu-our-services-container" aria-label="Our Services">
+<section id="nav_menu-5" class="widget widget_nav_menu"><p class="widget-title">Our Services</p><nav class="menu-our-services-container" aria-label="Our Services">
 <ul id="menu-our-services" class="menu">
 <li id="menu-item-649" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-649"><a href="./services.html" class="menu-link">Landscaping</a></li>
 <li id="menu-item-650" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-650"><a href="./services.html" class="menu-link">Potted Plants</a></li>
-<li id="menu-item-651" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-651"><a href="./services.html" class="menu-link">Plants for  Retail Business</a></li>
+<li id="menu-item-651" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-651"><a href="./services.html" class="menu-link">Plants for Retail Business</a></li>
 </ul></nav></section> </aside>
 </div>
 <div class="site-footer-primary-section-4 site-footer-section site-footer-section-4">
 <aside class="footer-widget-area widget-area site-footer-focus-item footer-widget-area-inner" data-section="sidebar-widgets-footer-widget-4" aria-label="Footer Widget 4">
-<section id="media_image-3" class="widget widget_media_image"><img width="75" height="75" src="./wp-content/uploads/sites/277/2020/07/garden-maintenance-logo-1.svg" class="image wp-image-555  attachment-75x75 size-75x75 astra-logo-svg" alt style="max-width: 100%; height: auto;" decoding="async" /></section><section id="text-6" class="widget widget_text"><h2 class="widget-title">PLANTS. LAWNS. LANDSCAPING.</h2> <div class="textwidget"><p>Contact us today to discuss your gardening goals and get started on creating the garden of your dreams.</p>
+<section id="media_image-3" class="widget widget_media_image"><img width="75" height="75" src="./wp-content/uploads/sites/277/2020/07/garden-maintenance-logo-1.svg" class="image wp-image-555  attachment-75x75 size-75x75 astra-logo-svg" alt style="max-width: 100%; height: auto;" decoding="async" /></section><section id="text-6" class="widget widget_text"><p class="widget-title">PLANTS. LAWNS. LANDSCAPING.</p> <div class="textwidget"><p>Contact us today to discuss your gardening goals and get started on creating the garden of your dreams.</p>
 </div>
 </section> </aside>
 </div>
@@ -47,7 +48,7 @@ Kerala, India.<br/>
 <div class="ast-builder-footer-grid-columns site-below-footer-inner-wrap ast-builder-grid-row">
 <div class="site-footer-below-section-1 site-footer-section site-footer-section-1">
 <div class="ast-builder-layout-element ast-flex site-footer-focus-item ast-footer-copyright" data-section="section-footer-builder">
-<div class="ast-footer-copyright"><p>Copyright © 2024 Beena Nursery Pvt. Ltd. & <a href="https://www.meebee.live/" target="_blank">MeeBee.live</a></p>
+<div class="ast-footer-copyright"><p>Copyright © ${new Date().getFullYear()} Beena Nursery Pvt. Ltd. & <a href="https://www.meebee.live/" target="_blank">MeeBee.live</a></p>
 </div> </div>
 </div>
 <div class="site-footer-below-section-2 site-footer-section site-footer-section-2">
@@ -75,14 +76,7 @@ Kerala, India.<br/>
         </svg>
       </span>
     </a>
-    <a href="#" aria-label="Youtube" target="_blank" rel="noopener noreferrer" style="--color: #1c86c6; --background-color: transparent;" class="ast-builder-social-element ast-inline-flex ast-youtube footer-social-item">
-      <span class="ahfb-svg-iconset ast-inline-flex svg-baseline">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-youtube" viewBox="0 0 16 16">
-          <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"/>
-        </svg>
-      </span>
-    </a>
-    <a href="#" aria-label="Google" Reviews target="_blank" rel="noopener noreferrer" style="--color: #dc4e41; --background-color: transparent;" class="ast-builder-social-element ast-inline-flex ast-google_reviews footer-social-item">
+    <a href="https://maps.app.goo.gl/ZFRXVUU5RNt4CRcv6" aria-label="Google Reviews" target="_blank" rel="noopener noreferrer" style="--color: #dc4e41; --background-color: transparent;" class="ast-builder-social-element ast-inline-flex ast-google_reviews footer-social-item">
       <span class="ahfb-svg-iconset ast-inline-flex svg-baseline">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 512">
           <path d="M488 261.8C488 403.3 391.1 504 248 504 110.8 504 0 393.2 0 256S110.8 8 248 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9C258.5 52.6 94.3 116.6 94.3 256c0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9H248v-85.3h236.1c2.3 12.7 3.9 24.9 3.9 41.4z"/>
